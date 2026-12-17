@@ -10,7 +10,7 @@ A trainer for **GONE Fishing** on Steam: cheats, items, boosts and presets. It a
 5. Load into a save. Press **F1** to show or hide Tacklebox.
 
 ## Half Sword Demo co-op
-Both of you need Tacklebox, Half Sword Demo and GONE Fishing installed (co-op uses a Steam file that comes with GONE Fishing).
+Both of you need Steam, Tacklebox and the free Half Sword Demo. You don't need GONE Fishing.
 1. Open Steam, then Tacklebox. Click **Half Sword Demo**, then **Start game**.
 2. One of you clicks **Host**, then **Invite** next to the other's name.
 3. The other clicks **Join** in Tacklebox. The host picks the fight in the game.
